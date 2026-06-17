@@ -1,0 +1,18 @@
+print("My Daily Routine During The Summer:")
+print("----------------------------------\n")
+print("1. Wake up at 9am")
+print("2. Brush teeth")
+print("3. Eat breakfast")
+print("4. Study for 2hrs")
+print("5. Call friends")
+print("6. Watch some TV")
+print("7. Eat Lunch")
+print("8. Go outside for a walk")
+print("9. Study for 2hrs")
+print("10. Read for some time")
+print("11. Eat Dinner")
+print("12. Go to bed at 11:30pm")
+study_hours_per_day = 4
+study_hours_per_week = study_hours_per_day * 7
+print("Study hours per day:", study_hours_per_day)
+print("Total study hours in a week:", study_hours_per_week)
